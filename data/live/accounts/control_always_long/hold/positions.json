@@ -34,20 +34,20 @@
   "entry": 64855.84375,
   "entry_date": "2026-11-17",
   "group": "crypto",
-  "last": 59866.37109375,
-  "last_date": "2026-11-27",
+  "last": 59321.421875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.07818173610512161
+  "unrealised": -0.0865842051386079
  },
  {
   "asset": "ETH-USD",
   "entry": 1819.27587890625,
   "entry_date": "2026-11-17",
   "group": "crypto",
-  "last": 1661.083251953125,
-  "last_date": "2026-11-27",
+  "last": 1645.990966796875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.08820362192579093
+  "unrealised": -0.09649938692286411
  },
  {
   "asset": "GLD",
@@ -144,10 +144,10 @@
   "entry": 71.50531768798828,
   "entry_date": "2026-11-17",
   "group": "crypto",
-  "last": 71.58027648925781,
-  "last_date": "2026-11-27",
+  "last": 70.45825958251953,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.00020170312232428603
+  "unrealised": -0.015893080253661124
  },
  {
   "asset": "SPY",

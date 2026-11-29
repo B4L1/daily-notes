@@ -24,20 +24,20 @@
   "entry": 60494.7109375,
   "entry_date": "2026-11-27",
   "group": "crypto",
-  "last": 59866.37109375,
-  "last_date": "2026-11-27",
+  "last": 59321.421875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.011636690571993484
+  "unrealised": -0.020644903195953496
  },
  {
   "asset": "ETH-USD",
   "entry": 1690.76904296875,
   "entry_date": "2026-11-26",
   "group": "crypto",
-  "last": 1661.083251953125,
-  "last_date": "2026-11-27",
+  "last": 1645.990966796875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.018807567155062738
+  "unrealised": -0.027733851450965213
  },
  {
   "asset": "GLD",
@@ -98,16 +98,6 @@
   "last_date": "2026-11-27",
   "side": "long",
   "unrealised": -0.051549314526437656
- },
- {
-  "asset": "SOL-USD",
-  "entry": 70.39324188232422,
-  "entry_date": "2026-11-26",
-  "group": "crypto",
-  "last": 71.58027648925781,
-  "last_date": "2026-11-27",
-  "side": "long",
-  "unrealised": 0.015612905801638518
  },
  {
   "asset": "TSLA",

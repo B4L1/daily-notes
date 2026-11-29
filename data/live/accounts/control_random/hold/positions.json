@@ -34,20 +34,20 @@
   "entry": 60378.19921875,
   "entry_date": "2026-11-26",
   "group": "crypto",
-  "last": 59866.37109375,
-  "last_date": "2026-11-27",
+  "last": 59321.421875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.009727035281321487
+  "unrealised": -0.018752631039413742
  },
  {
   "asset": "ETH-USD",
   "entry": 1677.69482421875,
   "entry_date": "2026-11-25",
   "group": "crypto",
-  "last": 1661.083251953125,
-  "last_date": "2026-11-27",
+  "last": 1645.990966796875,
+  "last_date": "2026-11-28",
   "side": "long",
-  "unrealised": -0.011151426663434187
+  "unrealised": -0.020147273189501852
  },
  {
   "asset": "JNJ",
@@ -108,16 +108,6 @@
   "last_date": "2026-11-27",
   "side": "long",
   "unrealised": -0.004446137737083372
- },
- {
-  "asset": "SOL-USD",
-  "entry": 70.9327621459961,
-  "entry_date": "2026-11-27",
-  "group": "crypto",
-  "last": 71.58027648925781,
-  "last_date": "2026-11-27",
-  "side": "long",
-  "unrealised": 0.007878565188663896
  },
  {
   "asset": "USO",
