@@ -20,24 +20,14 @@
   "unrealised": 0.009910181889911523
  },
  {
-  "asset": "BTC-USD",
-  "entry": 60494.7109375,
-  "entry_date": "2026-11-27",
-  "group": "crypto",
-  "last": 59321.421875,
-  "last_date": "2026-11-28",
-  "side": "long",
-  "unrealised": -0.020644903195953496
- },
- {
   "asset": "ETH-USD",
   "entry": 1690.76904296875,
   "entry_date": "2026-11-26",
   "group": "crypto",
-  "last": 1645.990966796875,
-  "last_date": "2026-11-28",
+  "last": 1654.6524658203125,
+  "last_date": "2026-11-29",
   "side": "long",
-  "unrealised": -0.027733851450965213
+  "unrealised": -0.022611035262996043
  },
  {
   "asset": "GLD",

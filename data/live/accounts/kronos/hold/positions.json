@@ -14,20 +14,20 @@
   "entry": 60494.7109375,
   "entry_date": "2026-11-27",
   "group": "crypto",
-  "last": 59321.421875,
-  "last_date": "2026-11-28",
+  "last": 59959.484375,
+  "last_date": "2026-11-29",
   "side": "long",
-  "unrealised": -0.020644903195953496
+  "unrealised": -0.010097493511506598
  },
  {
   "asset": "ETH-USD",
   "entry": 1661.083251953125,
   "entry_date": "2026-11-28",
   "group": "crypto",
-  "last": 1645.990966796875,
-  "last_date": "2026-11-28",
+  "last": 1654.6524658203125,
+  "last_date": "2026-11-29",
   "side": "long",
-  "unrealised": -0.01033580899753475
+  "unrealised": -0.005121441196731773
  },
  {
   "asset": "JPM",
@@ -54,10 +54,10 @@
   "entry": 70.9327621459961,
   "entry_date": "2026-11-27",
   "group": "crypto",
-  "last": 70.45825958251953,
-  "last_date": "2026-11-28",
+  "last": 71.34329223632812,
+  "last_date": "2026-11-29",
   "side": "long",
-  "unrealised": -0.007939469705126182
+  "unrealised": 0.0045375948702952315
  },
  {
   "asset": "XOM",
