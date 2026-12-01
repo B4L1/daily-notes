@@ -57,3 +57,4 @@
 {"estimator": "xgb_indicators", "n_predictions": 21, "run_date": "2026-11-28", "status": "ok"}
 {"estimator": "xgb_indicators", "n_predictions": 3, "run_date": "2026-11-29", "status": "ok"}
 {"estimator": "xgb_indicators", "n_predictions": 3, "run_date": "2026-11-30", "status": "ok"}
+{"error": "run started outside the live window", "estimator": "xgb_indicators", "run_date": "2026-12-01", "status": "skipped_late"}
