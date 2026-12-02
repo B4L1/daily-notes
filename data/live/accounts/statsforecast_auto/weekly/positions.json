@@ -4,79 +4,79 @@
   "entry": 382.8900146484375,
   "entry_date": "2026-11-25",
   "group": "stock",
-  "last": 427.7799987792969,
-  "last_date": "2026-11-30",
+  "last": 463.70001220703125,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.11698989243249533
+  "unrealised": 0.21080276833294284
  },
  {
   "asset": "GLD",
   "entry": 318.010009765625,
   "entry_date": "2026-11-25",
   "group": "commodity",
-  "last": 332.1499938964844,
-  "last_date": "2026-11-30",
+  "last": 330.6199951171875,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.04431395929889313
+  "unrealised": 0.03950279382512566
  },
  {
   "asset": "NVDA",
   "entry": 144.05999755859375,
   "entry_date": "2026-11-25",
   "group": "stock",
-  "last": 152.5500030517578,
-  "last_date": "2026-11-30",
+  "last": 156.6699981689453,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.05868381672251463
+  "unrealised": 0.08728297809284422
  },
  {
   "asset": "NVDA",
   "entry": 151.89999389648438,
   "entry_date": "2026-11-27",
   "group": "stock",
-  "last": 152.5500030517578,
-  "last_date": "2026-11-30",
+  "last": 156.6699981689453,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.004029191450898834
+  "unrealised": 0.031152267703259934
  },
  {
   "asset": "QQQ",
   "entry": 617.0999755859375,
   "entry_date": "2026-11-25",
   "group": "etf",
-  "last": 658.1500244140625,
-  "last_date": "2026-11-30",
+  "last": 670.010009765625,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.0664709049621951
+  "unrealised": 0.08568980922531944
  },
  {
   "asset": "QQQ",
   "entry": 645.719970703125,
   "entry_date": "2026-11-27",
   "group": "etf",
-  "last": 658.1500244140625,
-  "last_date": "2026-11-30",
+  "last": 670.010009765625,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.019199913700829734
+  "unrealised": 0.037566985945239544
  },
  {
   "asset": "SLV",
   "entry": 35.2400016784668,
   "entry_date": "2026-11-25",
   "group": "commodity",
-  "last": 38.79999923706055,
-  "last_date": "2026-11-30",
+  "last": 39.02000045776367,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.10087149231079816
+  "unrealised": 0.10711443244202866
  },
  {
   "asset": "SPY",
   "entry": 725.8599853515625,
   "entry_date": "2026-11-27",
   "group": "etf",
-  "last": 732.9199829101562,
-  "last_date": "2026-11-30",
+  "last": 739.0499877929688,
+  "last_date": "2026-12-01",
   "side": "long",
-  "unrealised": 0.009676390352230663
+  "unrealised": 0.018121551962625097
  }
 ]

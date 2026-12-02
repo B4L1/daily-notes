@@ -58,3 +58,4 @@
 {"estimator": "analog", "n_predictions": 3, "run_date": "2026-11-29", "status": "ok"}
 {"estimator": "analog", "n_predictions": 3, "run_date": "2026-11-30", "status": "ok"}
 {"error": "run started outside the live window", "estimator": "analog", "run_date": "2026-12-01", "status": "skipped_late"}
+{"error": "run started outside the live window", "estimator": "analog", "run_date": "2026-12-02", "status": "skipped_late"}
