@@ -59,3 +59,4 @@
 {"estimator": "control_persistence", "n_predictions": 3, "run_date": "2026-11-30", "status": "ok"}
 {"error": "run started outside the live window", "estimator": "control_persistence", "run_date": "2026-12-01", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "control_persistence", "run_date": "2026-12-02", "status": "skipped_late"}
+{"estimator": "control_persistence", "n_predictions": 18, "run_date": "2026-12-04", "skipped_stale": ["BTC-USD", "ETH-USD", "SOL-USD"], "status": "ok"}
