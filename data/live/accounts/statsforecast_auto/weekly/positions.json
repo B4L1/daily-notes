@@ -1,32 +1,12 @@
 [
  {
   "asset": "NVDA",
-  "entry": 151.89999389648438,
-  "entry_date": "2026-11-27",
+  "entry": 146.1699981689453,
+  "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 151.72000122070312,
-  "last_date": "2026-12-02",
+  "last": 138.80999755859375,
+  "last_date": "2026-12-04",
   "side": "long",
-  "unrealised": -0.0014349419553230378
- },
- {
-  "asset": "QQQ",
-  "entry": 645.719970703125,
-  "entry_date": "2026-11-27",
-  "group": "etf",
-  "last": 666.260009765625,
-  "last_date": "2026-12-02",
-  "side": "long",
-  "unrealised": 0.03175951495140216
- },
- {
-  "asset": "SPY",
-  "entry": 725.8599853515625,
-  "entry_date": "2026-11-27",
-  "group": "etf",
-  "last": 738.8599853515625,
-  "last_date": "2026-12-02",
-  "side": "long",
-  "unrealised": 0.0178597901280556
+  "unrealised": -0.05060233428575936
  }
 ]
