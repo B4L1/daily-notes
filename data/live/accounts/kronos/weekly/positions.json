@@ -20,6 +20,26 @@
   "unrealised": -0.014235203355148301
  },
  {
+  "asset": "BTC-USD",
+  "entry": 45358.2890625,
+  "entry_date": "2026-12-05",
+  "group": "crypto",
+  "last": 43018.3359375,
+  "last_date": "2026-12-05",
+  "side": "long",
+  "unrealised": -0.052838214047838866
+ },
+ {
+  "asset": "ETH-USD",
+  "entry": 1412.350341796875,
+  "entry_date": "2026-12-05",
+  "group": "crypto",
+  "last": 1327.8858642578125,
+  "last_date": "2026-12-05",
+  "side": "long",
+  "unrealised": -0.06105419662135805
+ },
+ {
   "asset": "GLD",
   "entry": 343.57000732421875,
   "entry_date": "2026-12-03",
@@ -58,6 +78,16 @@
   "last_date": "2026-12-04",
   "side": "long",
   "unrealised": -0.05060233428575936
+ },
+ {
+  "asset": "SOL-USD",
+  "entry": 57.58253479003906,
+  "entry_date": "2026-12-05",
+  "group": "crypto",
+  "last": 56.543460845947266,
+  "last_date": "2026-12-05",
+  "side": "long",
+  "unrealised": -0.019294949703595604
  },
  {
   "asset": "SPY",

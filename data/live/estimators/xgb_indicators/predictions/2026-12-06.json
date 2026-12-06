@@ -1,0 +1,26 @@
+{
+ "created_at": "2026-12-06T07:55:31.407793+00:00",
+ "estimator": "xgb_indicators",
+ "predictions": {
+  "BTC-USD": {
+   "asof": "2026-12-05",
+   "confidence": null,
+   "expected_return": 0.0178573876619339,
+   "path": null
+  },
+  "ETH-USD": {
+   "asof": "2026-12-05",
+   "confidence": null,
+   "expected_return": 0.009011028334498405,
+   "path": null
+  },
+  "SOL-USD": {
+   "asof": "2026-12-05",
+   "confidence": null,
+   "expected_return": 0.0007324632024392486,
+   "path": null
+  }
+ },
+ "run_date": "2026-12-06",
+ "schema_version": 2
+}

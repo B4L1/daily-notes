@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "asset": "BTC-USD",
+  "entry": 45358.2890625,
+  "entry_date": "2026-12-05",
+  "group": "crypto",
+  "last": 43018.3359375,
+  "last_date": "2026-12-05",
+  "side": "long",
+  "unrealised": -0.052838214047838866
+ },
+ {
+  "asset": "SOL-USD",
+  "entry": 57.58253479003906,
+  "entry_date": "2026-12-05",
+  "group": "crypto",
+  "last": 56.543460845947266,
+  "last_date": "2026-12-05",
+  "side": "long",
+  "unrealised": -0.019294949703595604
+ }
+]

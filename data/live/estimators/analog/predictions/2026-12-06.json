@@ -1,0 +1,26 @@
+{
+ "created_at": "2026-12-06T07:55:30.026891+00:00",
+ "estimator": "analog",
+ "predictions": {
+  "BTC-USD": {
+   "asof": "2026-12-05",
+   "confidence": 0.6666666666666666,
+   "expected_return": 0.008835825706654362,
+   "path": null
+  },
+  "ETH-USD": {
+   "asof": "2026-12-05",
+   "confidence": 0.6333333333333333,
+   "expected_return": 0.002825285608096769,
+   "path": null
+  },
+  "SOL-USD": {
+   "asof": "2026-12-05",
+   "confidence": 0.6666666666666666,
+   "expected_return": 0.0183323263111963,
+   "path": null
+  }
+ },
+ "run_date": "2026-12-06",
+ "schema_version": 2
+}
