@@ -4,29 +4,29 @@
   "entry": 45358.2890625,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 43018.3359375,
-  "last_date": "2026-12-05",
+  "last": 46408.94921875,
+  "last_date": "2026-12-06",
   "side": "long",
-  "unrealised": -0.052838214047838866
+  "unrealised": 0.021913575566139015
  },
  {
   "asset": "ETH-USD",
   "entry": 1412.350341796875,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 1327.8858642578125,
-  "last_date": "2026-12-05",
+  "last": 1431.2723388671875,
+  "last_date": "2026-12-06",
   "side": "long",
-  "unrealised": -0.06105419662135805
+  "unrealised": 0.012147523624512964
  },
  {
   "asset": "SOL-USD",
   "entry": 57.58253479003906,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 56.543460845947266,
-  "last_date": "2026-12-05",
+  "last": 61.24931716918945,
+  "last_date": "2026-12-06",
   "side": "long",
-  "unrealised": -0.019294949703595604
+  "unrealised": 0.062428724677898256
  }
 ]
