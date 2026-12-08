@@ -62,3 +62,4 @@
 {"estimator": "statsforecast_auto", "n_predictions": 21, "run_date": "2026-12-05", "status": "ok"}
 {"estimator": "statsforecast_auto", "n_predictions": 3, "run_date": "2026-12-06", "status": "ok"}
 {"estimator": "statsforecast_auto", "n_predictions": 3, "run_date": "2026-12-07", "status": "ok"}
+{"error": "run started outside the live window", "estimator": "statsforecast_auto", "run_date": "2026-12-08", "status": "skipped_late"}

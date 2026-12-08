@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "asset": "JPM",
+  "entry": 317.05999755859375,
+  "entry_date": "2026-12-07",
+  "group": "stock",
+  "last": 314.7799987792969,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": -0.007441064141970571
+ },
+ {
+  "asset": "NVDA",
+  "entry": 129.67999267578125,
+  "entry_date": "2026-12-07",
+  "group": "stock",
+  "last": 130.8699951171875,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": 0.008926453644483384
+ },
+ {
+  "asset": "QQQ",
+  "entry": 646.739990234375,
+  "entry_date": "2026-12-07",
+  "group": "etf",
+  "last": 644.1599731445312,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": -0.004039264818631044
+ },
+ {
+  "asset": "SPY",
+  "entry": 724.8599853515625,
+  "entry_date": "2026-12-07",
+  "group": "etf",
+  "last": 721.1400146484375,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": -0.005181985181001219
+ },
+ {
+  "asset": "TSLA",
+  "entry": 370.80999755859375,
+  "entry_date": "2026-12-07",
+  "group": "stock",
+  "last": 368.1199951171875,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": -0.00750439567195374
+ }
+]

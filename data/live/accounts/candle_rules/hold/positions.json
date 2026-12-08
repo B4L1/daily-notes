@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "asset": "GLD",
+  "entry": 344.70001220703125,
+  "entry_date": "2026-12-07",
+  "group": "commodity",
+  "last": 346.3800048828125,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": 0.004723781886529871
+ },
+ {
+  "asset": "SLV",
+  "entry": 40.66999816894531,
+  "entry_date": "2026-12-07",
+  "group": "commodity",
+  "last": 40.88999938964844,
+  "last_date": "2026-12-07",
+  "side": "long",
+  "unrealised": 0.005259422931105912
+ }
+]
