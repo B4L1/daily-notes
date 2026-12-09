@@ -4,259 +4,259 @@
   "entry": 349.489990234375,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 349.4599914550781,
-  "last_date": "2026-12-07",
+  "last": 354.04998779296875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.0003358358755189137
+  "unrealised": 0.012797577000805388
  },
  {
   "asset": "AAPL",
   "entry": 348.8399963378906,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 349.4599914550781,
-  "last_date": "2026-12-07",
+  "last": 354.04998779296875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.0015273051361547054
+  "unrealised": 0.014685189513164859
  },
  {
   "asset": "AMD",
   "entry": 465.1300048828125,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 428.69000244140625,
-  "last_date": "2026-12-07",
+  "last": 418.9599914550781,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.0785936932876157
+  "unrealised": -0.0995125995808778
  },
  {
   "asset": "AMD",
   "entry": 425.5199890136719,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 428.69000244140625,
-  "last_date": "2026-12-07",
+  "last": 418.9599914550781,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.007199740340241817
+  "unrealised": -0.015666426320651544
  },
  {
   "asset": "AMZN",
   "entry": 255.8300018310547,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 255.25999450683594,
-  "last_date": "2026-12-07",
+  "last": 259.42999267578125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.002478070672473992
+  "unrealised": 0.013821808697026622
  },
  {
   "asset": "GOOGL",
   "entry": 289.9100036621094,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 287.75,
-  "last_date": "2026-12-07",
+  "last": 284.54998779296875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.007700600651320971
+  "unrealised": -0.018738550934543602
  },
  {
   "asset": "GOOGL",
   "entry": 290.5199890136719,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 287.75,
-  "last_date": "2026-12-07",
+  "last": 284.54998779296875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.009784590108846275
+  "unrealised": -0.020799364747573962
  },
  {
   "asset": "JNJ",
   "entry": 266.739990234375,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 267.9100036621094,
-  "last_date": "2026-12-07",
+  "last": 267.8399963378906,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.0041363442699623165
+  "unrealised": 0.003873888969738143
  },
  {
   "asset": "JPM",
   "entry": 317.5199890136719,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 314.7799987792969,
-  "last_date": "2026-12-07",
+  "last": 311.5299987792969,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.00887934721963915
+  "unrealised": -0.019114923285560664
  },
  {
   "asset": "JPM",
   "entry": 317.05999755859375,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 314.7799987792969,
-  "last_date": "2026-12-07",
+  "last": 311.5299987792969,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.007441064141970571
+  "unrealised": -0.017691490007817584
  },
  {
   "asset": "META",
   "entry": 636.3699951171875,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 650.5999755859375,
-  "last_date": "2026-12-07",
+  "last": 660.6199951171875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.022111174439297082
+  "unrealised": 0.03785676208191488
  },
  {
   "asset": "MSFT",
   "entry": 470.30999755859375,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 458.57000732421875,
-  "last_date": "2026-12-07",
+  "last": 476.8800048828125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.025212238300946127
+  "unrealised": 0.013719525118164627
  },
  {
   "asset": "MSFT",
   "entry": 457.29998779296875,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 458.57000732421875,
-  "last_date": "2026-12-07",
+  "last": 476.8800048828125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.0025272131317549407
+  "unrealised": 0.0425665703313077
  },
  {
   "asset": "NVDA",
   "entry": 146.1699981689453,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 130.8699951171875,
-  "last_date": "2026-12-07",
+  "last": 129.86000061035156,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.10492266363425587
+  "unrealised": -0.11183238874534587
  },
  {
   "asset": "NVDA",
   "entry": 129.67999267578125,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 130.8699951171875,
-  "last_date": "2026-12-07",
+  "last": 129.86000061035156,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.008926453644483384
+  "unrealised": 0.001138093343129393
  },
  {
   "asset": "QQQ",
   "entry": 663.530029296875,
   "entry_date": "2026-12-03",
   "group": "etf",
-  "last": 644.1599731445312,
-  "last_date": "2026-12-07",
+  "last": 649.72998046875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.029242433344531034
+  "unrealised": -0.020847926572740823
  },
  {
   "asset": "QQQ",
   "entry": 646.739990234375,
   "entry_date": "2026-12-07",
   "group": "etf",
-  "last": 644.1599731445312,
-  "last_date": "2026-12-07",
+  "last": 649.72998046875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.004039264818631044
+  "unrealised": 0.00457317203130036
  },
  {
   "asset": "SPY",
   "entry": 733.0999755859375,
   "entry_date": "2026-12-03",
   "group": "etf",
-  "last": 721.1400146484375,
-  "last_date": "2026-12-07",
+  "last": 724.3599853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.016364229076246913
+  "unrealised": -0.011971962249950235
  },
  {
   "asset": "SPY",
   "entry": 724.8599853515625,
   "entry_date": "2026-12-07",
   "group": "etf",
-  "last": 721.1400146484375,
-  "last_date": "2026-12-07",
+  "last": 724.3599853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.005181985181001219
+  "unrealised": -0.0007397883868668409
  },
  {
   "asset": "TSLA",
   "entry": 370.80999755859375,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 368.1199951171875,
-  "last_date": "2026-12-07",
+  "last": 364.70001220703125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.00750439567195374
+  "unrealised": -0.01672740188180069
  },
  {
   "asset": "USO",
   "entry": 141.50999450683594,
   "entry_date": "2026-12-03",
   "group": "commodity",
-  "last": 135.47000122070312,
-  "last_date": "2026-12-07",
+  "last": 137.1699981689453,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.04283245014906735
+  "unrealised": -0.030819185968210667
  },
  {
   "asset": "USO",
   "entry": 139.07000732421875,
   "entry_date": "2026-12-07",
   "group": "commodity",
-  "last": 135.47000122070312,
-  "last_date": "2026-12-07",
+  "last": 137.1699981689453,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.026036286862147113
+  "unrealised": -0.013812249623988877
  },
  {
   "asset": "WMT",
   "entry": 125.19999694824219,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 125.72000122070312,
-  "last_date": "2026-12-07",
+  "last": 126.30999755859375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.003903388858914253
+  "unrealised": 0.008615819787603035
  },
  {
   "asset": "WMT",
   "entry": 128.17999267578125,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 125.72000122070312,
-  "last_date": "2026-12-07",
+  "last": 126.30999755859375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.019441696018429627
+  "unrealised": -0.014838822156648696
  },
  {
   "asset": "XOM",
   "entry": 161.07000732421875,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 162.14999389648438,
-  "last_date": "2026-12-07",
+  "last": 162.74000549316406,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.0064550755768063295
+  "unrealised": 0.010118151071004527
  },
  {
   "asset": "XOM",
   "entry": 163.19000244140625,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 162.14999389648438,
-  "last_date": "2026-12-07",
+  "last": 162.74000549316406,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.006622991784807991
+  "unrealised": -0.003007503165083608
  }
 ]

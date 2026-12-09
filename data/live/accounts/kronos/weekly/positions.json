@@ -4,289 +4,289 @@
   "entry": 465.1300048828125,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 428.69000244140625,
-  "last_date": "2026-12-07",
+  "last": 418.9599914550781,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.0785936932876157
+  "unrealised": -0.0995125995808778
  },
  {
   "asset": "AMZN",
   "entry": 258.1300048828125,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 255.25999450683594,
-  "last_date": "2026-12-07",
+  "last": 259.42999267578125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.011368468685108907
+  "unrealised": 0.004786174673141547
  },
  {
   "asset": "AMZN",
   "entry": 255.8300018310547,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 255.25999450683594,
-  "last_date": "2026-12-07",
+  "last": 259.42999267578125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.002478070672473992
+  "unrealised": 0.013821808697026622
  },
  {
   "asset": "BTC-USD",
   "entry": 45358.2890625,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 47403.43359375,
-  "last_date": "2026-12-07",
+  "last": 47297.51953125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.04383866126832878
+  "unrealised": 0.041503607087734345
  },
  {
   "asset": "BTC-USD",
   "entry": 43018.3359375,
   "entry_date": "2026-12-06",
   "group": "crypto",
-  "last": 47403.43359375,
-  "last_date": "2026-12-07",
+  "last": 47297.51953125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.10068554819556416
+  "unrealised": 0.0982234803309707
  },
  {
   "asset": "BTC-USD",
   "entry": 46408.94921875,
   "entry_date": "2026-12-07",
   "group": "crypto",
-  "last": 47403.43359375,
-  "last_date": "2026-12-07",
+  "last": 47297.51953125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.020178719928832328
+  "unrealised": 0.01789652944008055
  },
  {
   "asset": "ETH-USD",
   "entry": 1412.350341796875,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 1442.10009765625,
-  "last_date": "2026-12-07",
+  "last": 1428.8314208984375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.019814005848241417
+  "unrealised": 0.010419256992280275
  },
  {
   "asset": "ETH-USD",
   "entry": 1327.8858642578125,
   "entry_date": "2026-12-06",
   "group": "crypto",
-  "last": 1442.10009765625,
-  "last_date": "2026-12-07",
+  "last": 1428.8314208984375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.08476208618353251
+  "unrealised": 0.07476975392444293
  },
  {
   "asset": "ETH-USD",
   "entry": 1431.2723388671875,
   "entry_date": "2026-12-07",
   "group": "crypto",
-  "last": 1442.10009765625,
-  "last_date": "2026-12-07",
+  "last": 1428.8314208984375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.006315128239418239
+  "unrealised": -0.002955418250926294
  },
  {
   "asset": "GLD",
   "entry": 343.57000732421875,
   "entry_date": "2026-12-03",
   "group": "commodity",
-  "last": 346.3800048828125,
-  "last_date": "2026-12-07",
+  "last": 344.6099853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.008028820906046046
+  "unrealised": 0.0028769755949980937
  },
  {
   "asset": "GLD",
   "entry": 344.70001220703125,
   "entry_date": "2026-12-07",
   "group": "commodity",
-  "last": 346.3800048828125,
-  "last_date": "2026-12-07",
+  "last": 344.6099853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.004723781886529871
+  "unrealised": -0.00041117450618101663
  },
  {
   "asset": "JPM",
   "entry": 317.5199890136719,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 314.7799987792969,
-  "last_date": "2026-12-07",
+  "last": 311.5299987792969,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.00887934721963915
+  "unrealised": -0.019114923285560664
  },
  {
   "asset": "JPM",
   "entry": 317.05999755859375,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 314.7799987792969,
-  "last_date": "2026-12-07",
+  "last": 311.5299987792969,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.007441064141970571
+  "unrealised": -0.017691490007817584
  },
  {
   "asset": "META",
   "entry": 638.0599975585938,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 650.5999755859375,
-  "last_date": "2026-12-07",
+  "last": 660.6199951171875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.019403289777333604
+  "unrealised": 0.035107172750078325
  },
  {
   "asset": "MSFT",
   "entry": 470.30999755859375,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 458.57000732421875,
-  "last_date": "2026-12-07",
+  "last": 476.8800048828125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.025212238300946127
+  "unrealised": 0.013719525118164627
  },
  {
   "asset": "MSFT",
   "entry": 457.29998779296875,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 458.57000732421875,
-  "last_date": "2026-12-07",
+  "last": 476.8800048828125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.0025272131317549407
+  "unrealised": 0.0425665703313077
  },
  {
   "asset": "NVDA",
   "entry": 146.1699981689453,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 130.8699951171875,
-  "last_date": "2026-12-07",
+  "last": 129.86000061035156,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.10492266363425587
+  "unrealised": -0.11183238874534587
  },
  {
   "asset": "NVDA",
   "entry": 129.67999267578125,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 130.8699951171875,
-  "last_date": "2026-12-07",
+  "last": 129.86000061035156,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.008926453644483384
+  "unrealised": 0.001138093343129393
  },
  {
   "asset": "QQQ",
   "entry": 646.739990234375,
   "entry_date": "2026-12-07",
   "group": "etf",
-  "last": 644.1599731445312,
-  "last_date": "2026-12-07",
+  "last": 649.72998046875,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.004039264818631044
+  "unrealised": 0.00457317203130036
  },
  {
   "asset": "SOL-USD",
   "entry": 57.58253479003906,
   "entry_date": "2026-12-05",
   "group": "crypto",
-  "last": 59.24806213378906,
-  "last_date": "2026-12-07",
+  "last": 59.65034103393555,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.02767417553035731
+  "unrealised": 0.03466030251509841
  },
  {
   "asset": "SOL-USD",
   "entry": 56.543460845947266,
   "entry_date": "2026-12-06",
   "group": "crypto",
-  "last": 59.24806213378906,
-  "last_date": "2026-12-07",
+  "last": 59.65034103393555,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.046582255885618346
+  "unrealised": 0.053696763807984355
  },
  {
   "asset": "SOL-USD",
   "entry": 61.24931716918945,
   "entry_date": "2026-12-07",
   "group": "crypto",
-  "last": 59.24806213378906,
-  "last_date": "2026-12-07",
+  "last": 59.65034103393555,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.03392391585562185
+  "unrealised": -0.027356023857164652
  },
  {
   "asset": "SPY",
   "entry": 733.0999755859375,
   "entry_date": "2026-12-03",
   "group": "etf",
-  "last": 721.1400146484375,
-  "last_date": "2026-12-07",
+  "last": 724.3599853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.016364229076246913
+  "unrealised": -0.011971962249950235
  },
  {
   "asset": "SPY",
   "entry": 724.8599853515625,
   "entry_date": "2026-12-07",
   "group": "etf",
-  "last": 721.1400146484375,
-  "last_date": "2026-12-07",
+  "last": 724.3599853515625,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.005181985181001219
+  "unrealised": -0.0007397883868668409
  },
  {
   "asset": "TSLA",
   "entry": 420.07000732421875,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 368.1199951171875,
-  "last_date": "2026-12-07",
+  "last": 364.70001220703125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.12391989144962959
+  "unrealised": -0.13206135085050666
  },
  {
   "asset": "TSLA",
   "entry": 370.80999755859375,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 368.1199951171875,
-  "last_date": "2026-12-07",
+  "last": 364.70001220703125,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.00750439567195374
+  "unrealised": -0.01672740188180069
  },
  {
   "asset": "USO",
   "entry": 141.50999450683594,
   "entry_date": "2026-12-03",
   "group": "commodity",
-  "last": 135.47000122070312,
-  "last_date": "2026-12-07",
+  "last": 137.1699981689453,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.04283245014906735
+  "unrealised": -0.030819185968210667
  },
  {
   "asset": "WMT",
   "entry": 125.19999694824219,
   "entry_date": "2026-12-03",
   "group": "stock",
-  "last": 125.72000122070312,
-  "last_date": "2026-12-07",
+  "last": 126.30999755859375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": 0.003903388858914253
+  "unrealised": 0.008615819787603035
  },
  {
   "asset": "WMT",
   "entry": 128.17999267578125,
   "entry_date": "2026-12-07",
   "group": "stock",
-  "last": 125.72000122070312,
-  "last_date": "2026-12-07",
+  "last": 126.30999755859375,
+  "last_date": "2026-12-08",
   "side": "long",
-  "unrealised": -0.019441696018429627
+  "unrealised": -0.014838822156648696
  }
 ]

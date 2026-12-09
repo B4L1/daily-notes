@@ -62,3 +62,4 @@
 {"estimator": "timesfm", "n_predictions": 3, "run_date": "2026-12-06", "status": "ok"}
 {"estimator": "timesfm", "n_predictions": 3, "run_date": "2026-12-07", "status": "ok"}
 {"error": "run started outside the live window", "estimator": "timesfm", "run_date": "2026-12-08", "status": "skipped_late"}
+{"error": "run started outside the live window", "estimator": "timesfm", "run_date": "2026-12-09", "status": "skipped_late"}
