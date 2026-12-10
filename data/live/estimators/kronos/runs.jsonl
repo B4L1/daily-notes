@@ -63,3 +63,4 @@
 {"estimator": "kronos", "n_predictions": 3, "run_date": "2026-12-07", "status": "ok"}
 {"error": "run started outside the live window", "estimator": "kronos", "run_date": "2026-12-08", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "kronos", "run_date": "2026-12-09", "status": "skipped_late"}
+{"error": "run started outside the live window", "estimator": "kronos", "run_date": "2026-12-10", "status": "skipped_late"}
