@@ -67,3 +67,4 @@
 {"error": "run started outside the live window", "estimator": "control_always_long", "run_date": "2026-12-09", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "control_always_long", "run_date": "2026-12-10", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "control_always_long", "run_date": "2026-12-11", "status": "skipped_late"}
+{"error": "run started outside the live window", "estimator": "control_always_long", "run_date": "2026-12-12", "status": "skipped_late"}
