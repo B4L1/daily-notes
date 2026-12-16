@@ -69,3 +69,4 @@
 {"error": "run started outside the live window", "estimator": "lstm", "run_date": "2026-12-13", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "lstm", "run_date": "2026-12-14", "status": "skipped_late"}
 {"error": "run started outside the live window", "estimator": "lstm", "run_date": "2026-12-15", "status": "skipped_late"}
+{"error": "run started outside the live window", "estimator": "lstm", "run_date": "2026-12-16", "status": "skipped_late"}
