@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "asset": "AAPL",
+  "entry": 326.04998779296875,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 328.7300109863281,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.007969669663233064
+ },
+ {
+  "asset": "AMZN",
+  "entry": 254.8000030517578,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 259.42999267578125,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.017921073660006698
+ },
+ {
+  "asset": "JPM",
+  "entry": 295.05999755859375,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 300.8999938964844,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.01954257231143605
+ },
+ {
+  "asset": "QQQ",
+  "entry": 650.6599731445312,
+  "entry_date": "2026-12-17",
+  "group": "etf",
+  "last": 667.3900146484375,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.02566241845883465
+ },
+ {
+  "asset": "SLV",
+  "entry": 38.959999084472656,
+  "entry_date": "2026-12-17",
+  "group": "commodity",
+  "last": 39.290000915527344,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.008320273070057876
+ },
+ {
+  "asset": "SPY",
+  "entry": 704.9099731445312,
+  "entry_date": "2026-12-17",
+  "group": "etf",
+  "last": 719.1400146484375,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.020137033871045255
+ }
+]

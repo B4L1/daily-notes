@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "asset": "JPM",
+  "entry": 295.05999755859375,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 300.8999938964844,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.01954257231143605
+ },
+ {
+  "asset": "SLV",
+  "entry": 38.959999084472656,
+  "entry_date": "2026-12-17",
+  "group": "commodity",
+  "last": 39.290000915527344,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.008320273070057876
+ }
+]

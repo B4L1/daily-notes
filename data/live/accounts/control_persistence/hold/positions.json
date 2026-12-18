@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "asset": "AMD",
+  "entry": 473.0899963378906,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 507.17999267578125,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.07180816356671146
+ },
+ {
+  "asset": "GOOGL",
+  "entry": 271.0899963378906,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 279.9200134277344,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.03232227197287604
+ },
+ {
+  "asset": "JPM",
+  "entry": 295.05999755859375,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 300.8999938964844,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.01954257231143605
+ },
+ {
+  "asset": "NVDA",
+  "entry": 130.41000366210938,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 137.77000427246094,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.056187392866127256
+ },
+ {
+  "asset": "QQQ",
+  "entry": 650.6599731445312,
+  "entry_date": "2026-12-17",
+  "group": "etf",
+  "last": 667.3900146484375,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.02566241845883465
+ },
+ {
+  "asset": "SPY",
+  "entry": 704.9099731445312,
+  "entry_date": "2026-12-17",
+  "group": "etf",
+  "last": 719.1400146484375,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.020137033871045255
+ },
+ {
+  "asset": "USO",
+  "entry": 135.83999633789062,
+  "entry_date": "2026-12-17",
+  "group": "commodity",
+  "last": 136.02000427246094,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.0011751467860950772
+ },
+ {
+  "asset": "V",
+  "entry": 417.67999267578125,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 423.6400146484375,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.014019349926183006
+ },
+ {
+  "asset": "XOM",
+  "entry": 148.66000366210938,
+  "entry_date": "2026-12-17",
+  "group": "stock",
+  "last": 150.1300048828125,
+  "last_date": "2026-12-17",
+  "side": "long",
+  "unrealised": 0.00963834376759673
+ }
+]
