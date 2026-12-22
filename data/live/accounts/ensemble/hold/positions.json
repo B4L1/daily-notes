@@ -1,32 +1,12 @@
 [
  {
-  "asset": "AAPL",
-  "entry": 326.04998779296875,
-  "entry_date": "2026-12-17",
-  "group": "stock",
-  "last": 337.760009765625,
-  "last_date": "2026-12-18",
-  "side": "long",
-  "unrealised": 0.03566480573859651
- },
- {
-  "asset": "V",
-  "entry": 425.4800109863281,
-  "entry_date": "2026-12-18",
-  "group": "stock",
-  "last": 428.2099914550781,
-  "last_date": "2026-12-18",
-  "side": "long",
-  "unrealised": 0.00616623671678837
- },
- {
   "asset": "WMT",
   "entry": 121.37000274658203,
   "entry_date": "2026-12-18",
   "group": "stock",
-  "last": 121.77999877929688,
-  "last_date": "2026-12-18",
+  "last": 121.66000366210938,
+  "last_date": "2026-12-21",
   "side": "long",
-  "unrealised": 0.0031280672607457427
+  "unrealised": 0.002139395311565234
  }
 ]
