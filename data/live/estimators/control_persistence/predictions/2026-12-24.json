@@ -1,0 +1,116 @@
+{
+ "created_at": "2026-12-24T06:30:23.943391+00:00",
+ "estimator": "control_persistence",
+ "predictions": {
+  "AAPL": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0026057975891347063,
+   "path": null
+  },
+  "AMD": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.025187074467661885,
+   "path": null
+  },
+  "AMZN": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0015027807876271115,
+   "path": null
+  },
+  "GLD": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.004944203224414467,
+   "path": null
+  },
+  "GOOGL": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": -0.0017246136066582096,
+   "path": null
+  },
+  "JNJ": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.006878450087979937,
+   "path": null
+  },
+  "JPM": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0048454966971545055,
+   "path": null
+  },
+  "META": {
+   "asof": "2026-12-22",
+   "confidence": null,
+   "expected_return": 0.013218159313004074,
+   "path": null
+  },
+  "MSFT": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.002832772836928399,
+   "path": null
+  },
+  "NVDA": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.04357819018742082,
+   "path": null
+  },
+  "QQQ": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.012059366240943392,
+   "path": null
+  },
+  "SLV": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0117584837770357,
+   "path": null
+  },
+  "SPY": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.007877027773047773,
+   "path": null
+  },
+  "TSLA": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.004742924658795777,
+   "path": null
+  },
+  "USO": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": -0.03590711304217176,
+   "path": null
+  },
+  "V": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.004649910054808748,
+   "path": null
+  },
+  "WMT": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0033349278068401933,
+   "path": null
+  },
+  "XOM": {
+   "asof": "2026-12-23",
+   "confidence": null,
+   "expected_return": 0.0032141836057306694,
+   "path": null
+  }
+ },
+ "run_date": "2026-12-24",
+ "schema_version": 2
+}
