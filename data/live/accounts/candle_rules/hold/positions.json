@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "asset": "AMD",
+  "entry": 484.70001220703125,
+  "entry_date": "2026-12-24",
+  "group": "stock",
+  "last": 481.1000061035156,
+  "last_date": "2026-12-24",
+  "side": "long",
+  "unrealised": -0.00767728700815043
+ },
+ {
+  "asset": "QQQ",
+  "entry": 679.0499877929688,
+  "entry_date": "2026-12-24",
+  "group": "etf",
+  "last": 680.8400268554688,
+  "last_date": "2026-12-24",
+  "side": "long",
+  "unrealised": 0.002586093210630852
+ },
+ {
+  "asset": "SPY",
+  "entry": 736.6199951171875,
+  "entry_date": "2026-12-24",
+  "group": "etf",
+  "last": 740.22998046875,
+  "last_date": "2026-12-24",
+  "side": "long",
+  "unrealised": 0.004850743090727744
+ },
+ {
+  "asset": "XOM",
+  "entry": 159.52000427246094,
+  "entry_date": "2026-12-24",
+  "group": "stock",
+  "last": 160.16000366210938,
+  "last_date": "2026-12-24",
+  "side": "long",
+  "unrealised": 0.0037620321746939245
+ }
+]
