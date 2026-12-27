@@ -1,0 +1,7 @@
+{
+ "created_at": "2026-12-27T06:11:36.341886+00:00",
+ "estimator": "xgb_indicators",
+ "predictions": {},
+ "run_date": "2026-12-27",
+ "schema_version": 2
+}
