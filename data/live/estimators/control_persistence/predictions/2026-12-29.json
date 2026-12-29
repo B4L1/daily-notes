@@ -1,0 +1,134 @@
+{
+ "created_at": "2026-12-29T07:30:34.422170+00:00",
+ "estimator": "control_persistence",
+ "predictions": {
+  "AAPL": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.005525511580161013,
+   "path": null
+  },
+  "AMD": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": 0.006298064312734386,
+   "path": null
+  },
+  "AMZN": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.0006199004976231715,
+   "path": null
+  },
+  "BTC-USD": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.005523429453006656,
+   "path": null
+  },
+  "ETH-USD": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.002955821460924324,
+   "path": null
+  },
+  "GLD": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.010287611005348696,
+   "path": null
+  },
+  "GOOGL": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.009388549266389323,
+   "path": null
+  },
+  "JNJ": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": 0.005315002581018025,
+   "path": null
+  },
+  "JPM": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.0002567787231640972,
+   "path": null
+  },
+  "META": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.010557924713617939,
+   "path": null
+  },
+  "MSFT": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.006214760872937597,
+   "path": null
+  },
+  "NVDA": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": 0.00014104401186409987,
+   "path": null
+  },
+  "QQQ": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.003187303712643197,
+   "path": null
+  },
+  "SLV": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.01514355164258574,
+   "path": null
+  },
+  "SOL-USD": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": 0.004456250879103063,
+   "path": null
+  },
+  "SPY": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.002228987507181812,
+   "path": null
+  },
+  "TSLA": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.019541580240131307,
+   "path": null
+  },
+  "USO": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.003822998501156638,
+   "path": null
+  },
+  "V": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.000737616698648913,
+   "path": null
+  },
+  "WMT": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": -0.0030470471991630443,
+   "path": null
+  },
+  "XOM": {
+   "asof": "2026-12-28",
+   "confidence": null,
+   "expected_return": 0.007742196591047801,
+   "path": null
+  }
+ },
+ "run_date": "2026-12-29",
+ "schema_version": 2
+}
