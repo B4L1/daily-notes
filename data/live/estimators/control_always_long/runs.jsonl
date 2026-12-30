@@ -85,3 +85,4 @@
 {"estimator": "control_always_long", "n_predictions": 0, "run_date": "2026-12-27", "skipped_stale": ["BTC-USD", "ETH-USD", "SOL-USD"], "status": "ok"}
 {"estimator": "control_always_long", "n_predictions": 0, "run_date": "2026-12-28", "skipped_stale": ["BTC-USD", "ETH-USD", "SOL-USD"], "status": "ok"}
 {"estimator": "control_always_long", "n_predictions": 21, "run_date": "2026-12-29", "status": "ok"}
+{"estimator": "control_always_long", "n_predictions": 18, "run_date": "2026-12-30", "skipped_stale": ["BTC-USD", "ETH-USD", "SOL-USD"], "status": "ok"}
