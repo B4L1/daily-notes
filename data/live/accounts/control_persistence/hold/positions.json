@@ -1,42 +1,42 @@
 [
  {
-  "asset": "AMD",
-  "entry": 477.3900146484375,
-  "entry_date": "2026-12-29",
-  "group": "stock",
-  "last": 476.95001220703125,
-  "last_date": "2026-12-29",
-  "side": "long",
-  "unrealised": -0.001171683378171001
- },
- {
   "asset": "JNJ",
   "entry": 257.0,
   "entry_date": "2026-12-24",
   "group": "stock",
-  "last": 259.79998779296875,
-  "last_date": "2026-12-29",
+  "last": 257.92999267578125,
+  "last_date": "2026-12-30",
   "side": "long",
-  "unrealised": 0.010644894136065147
+  "unrealised": 0.003368648543895819
  },
  {
-  "asset": "NVDA",
-  "entry": 140.02000427246094,
-  "entry_date": "2026-12-24",
-  "group": "stock",
-  "last": 140.11000061035156,
+  "asset": "SOL-USD",
+  "entry": 60.0130615234375,
+  "entry_date": "2026-12-29",
+  "group": "crypto",
+  "last": 59.27904510498047,
   "last_date": "2026-12-29",
   "side": "long",
-  "unrealised": 0.0003927391454402187
+  "unrealised": -0.013480944394835962
+ },
+ {
+  "asset": "WMT",
+  "entry": 124.20999908447266,
+  "entry_date": "2026-12-30",
+  "group": "stock",
+  "last": 123.30000305175781,
+  "last_date": "2026-12-30",
+  "side": "long",
+  "unrealised": -0.007576270343951724
  },
  {
   "asset": "XOM",
   "entry": 159.52000427246094,
   "entry_date": "2026-12-24",
   "group": "stock",
-  "last": 162.83999633789062,
-  "last_date": "2026-12-29",
+  "last": 161.80999755859375,
+  "last_date": "2026-12-30",
   "side": "long",
-  "unrealised": 0.020562387014227607
+  "unrealised": 0.014105524227679161
  }
 ]
