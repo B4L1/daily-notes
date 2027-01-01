@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "asset": "USO",
+  "entry": 136.1699981689453,
+  "entry_date": "2026-12-31",
+  "group": "commodity",
+  "last": 136.25,
+  "last_date": "2026-12-31",
+  "side": "long",
+  "unrealised": 0.00043751437269921607
+ }
+]
